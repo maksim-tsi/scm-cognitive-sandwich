@@ -4,8 +4,11 @@
 
 The latest research package supports **A Reproducible Research Methodology for
 LLM-Based Logistics Decision Support: Lessons from Urban Freight Experiments**,
-by Maksim Ilin and Dmitry Pavlyuk. **Status: manuscript prepared for Systems;
-not a published or accepted journal article.**
+by Maksim Ilin and Dmitry Pavlyuk. The Version of Record was published on
+18 December 2026 in *Systems*, 14(12), 1645
+([DOI: 10.3390/systems14121645](https://doi.org/10.3390/systems14121645)).
+The [tagged reproducibility release](https://github.com/maksim-tsi/scm-cognitive-sandwich/releases/tag/systems-urban-freight-2026-v1)
+remains the original snapshot.
 
 Start with [the Systems study](studies/2026-systems-urban-freight/README.md).
 It contains authored synthetic scenarios and references, source-qualified textual
@@ -33,11 +36,11 @@ reference provenance, licensing and the independent clean-copy verification reco
 | --- | --- | --- | --- |
 | IDWL 2026, pre-workshop source anchor 31 May | Four-port maritime implementation; 100 generated inputs, 78 main result rows and a separate 66-run Variant B batch | Published antecedent, DOI [10.25673/123541](https://doi.org/10.25673/123541) | [IDWL](studies/2026-idwl/README.md) |
 | Maritime extension, August–September 2026, subsequent development separate | 60 incidents; paired repair/verification analysis and retained simulation output | Research extension; associated manuscript not claimed accepted or published | [Maritime extension](studies/2026-maritime-extension/README.md) |
-| Urban freight, October 2026 | EVAL30; separately collected Luna extension; EVAL-OP-V2-R1 with 16 enriched assignments and six matched controls per arm | Systems manuscript | [Systems package](studies/2026-systems-urban-freight/README.md) |
+| Urban freight, October 2026 | EVAL30; separately collected Luna extension; EVAL-OP-V2-R1 with 16 enriched assignments and six matched controls per arm | Published in *Systems*, DOI [10.3390/systems14121645](https://doi.org/10.3390/systems14121645) | [Systems package](studies/2026-systems-urban-freight/README.md) |
 
 These are different experiments. Their results and denominators are not pooled.
 Study directories contain separate citation records and source/export manifests.
-Final publication releases/tags require author approval; none is created by this PR.
+Publication releases and tags require author approval.
 
 ## Historical code and compatibility
 
